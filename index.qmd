@@ -1,11 +1,12 @@
 ---
-title: "madelinewoodley.github.io"
+title: "Madeline Woodley"
+about:
+  template: jolla
+  image: images/headshot.jpg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/madelinewoodley
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+**Master's Student at the UBC Conservation Decisions Lab**
