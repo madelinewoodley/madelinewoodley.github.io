@@ -5,9 +5,12 @@ project:
 website:
   title: "Welcome!"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: ""
+        icon: house-door-fill
       - courses.qmd
       - href: additionalpages/hobbies.qmd
         text: My Hobbies #change title of hobbies.qmd on navigation bar of website
