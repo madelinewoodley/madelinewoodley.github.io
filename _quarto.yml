@@ -11,20 +11,21 @@ website:
       - href: index.qmd
         text: ""
         icon: house-door-fill
-      - courses.qmd
-      - sidebar:hobbies
-      - href: additionalpages/side-hustle.qmd
-        text: My Side Hustles #change title of hobbies.qmd on navigation bar
+      - href: additionalpages/education.qmd
+        text: Education
+      - sidebar:awards
+      - href: additionalpages/work-experience.qmd
+        text: Work Experience 
         
   sidebar:
-    - id: hobbies
-      title: "Hobbies"
+    - id: awards
+      title: "Awards"
       style: "docked"
       background: light
       collapse-level: 2
       contents: 
-        - additionalpages/knitting.qmd
-        - additionalpages/slugging.qmd
+        - additionalpages/undergraduate-awards.qmd
+        - additionalpages/graduate-awards.qmd
 
 format:
   html:

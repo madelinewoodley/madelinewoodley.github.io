@@ -1,5 +1,4 @@
 ---
-title: "slugging"
+title: "Awards"
 format: html
 ---
-

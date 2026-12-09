@@ -1,0 +1,9 @@
+---
+title: "Graduate Funding Awards"
+format: html
+---
+
+| Award Name | Award Dates | Amount | Description |
+|------------------------|--------------|---------------|--------------------|
+| Collaborative Conservation Leadership Fellowship | September 2026 - August 2028 | \$15,000 per annum | CCL Fellowships are awarded to a small selection of UBC graduate students working on applied, community-engaged, conservation-related research whose work centers collaboration, inclusion, and ethical engagement. |
+| Paper Excellence Bright Futures Fellowship | September 2026 - August 2027 | \$16,000 |  |
