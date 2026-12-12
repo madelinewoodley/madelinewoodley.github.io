@@ -1,4 +1,13 @@
 ---
-title: "ssic"
+title: "Land Management Assistant"
+subtitle: "Salt Spring Island Conservancy"
+description: " "
+date: November 2022
 format: html
 ---
+
+## Salt Spring Island, British Columbia
+
+### November 2022
+
+Reviewed several land management plans and applied background in restoration ecology and sampling techniques to suggest ways to improve and standardize data collection and monitoring efforts. Supported conservancy staff in the field, specifically in monitoring the survival of tree plantings and checking camera traps.

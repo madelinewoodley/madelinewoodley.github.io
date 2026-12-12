@@ -1,13 +1,14 @@
 ---
 title: "Research Assistant & Field Technician"
-subtitle: May 2022 - August 2023
+subtitle: "Conservation Decisions Lab"
 description: " "
+date: 31 August 2023
 format: html
 ---
 
-## Conservation Decisions Lab 
+## University of British Columbia, Vancouver
 
-### University of British Columbia, Vancouver
+### May 2022 - August 2023
 
 #### Seasonal Contract
 

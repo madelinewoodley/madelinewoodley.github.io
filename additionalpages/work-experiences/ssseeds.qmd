@@ -1,13 +1,14 @@
 ---
 title: "Head Gardener"
-subtitle: May 2021 - August 2021
+subtitle: "Salt Spring Seeds"
 description: " "
+date: 31 August 2021
 format: html
 ---
 
-## Salt Spring Seeds
+## Salt Spring Island, British Columbia
 
-### Salt Spring Island, British Columbia
+### May 2021 - August 2021
 
 #### Summer Student
 

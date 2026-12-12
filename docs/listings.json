@@ -4,17 +4,21 @@
     "items": [
       "/additionalpages/volunteer-experiences/cowichanestuary.html",
       "/additionalpages/volunteer-experiences/seagarden.html",
+      "/additionalpages/volunteer-experiences/stqeeye.html",
+      "/additionalpages/volunteer-experiences/SEC.html",
       "/additionalpages/volunteer-experiences/ssic.html",
-      "/additionalpages/volunteer-experiences/stqeeye.html"
+      "/additionalpages/volunteer-experiences/PTM.html",
+      "/additionalpages/volunteer-experiences/ROTR.html",
+      "/additionalpages/volunteer-experiences/sustainabilityambassadors.html"
     ]
   },
   {
     "listing": "/additionalpages/work-experience.html",
     "items": [
-      "/additionalpages/work-experiences/boatbasin.html",
-      "/additionalpages/work-experiences/ssseeds.html",
       "/additionalpages/work-experiences/CDL-researchtech.html",
-      "/additionalpages/work-experiences/CDL-researchassistant.html"
+      "/additionalpages/work-experiences/CDL-researchassistant.html",
+      "/additionalpages/work-experiences/ssseeds.html",
+      "/additionalpages/work-experiences/boatbasin.html"
     ]
   }
 ]

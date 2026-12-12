@@ -15,6 +15,7 @@ website:
         text: Education
       - sidebar:awards
       - sidebar:experience
+      - sidebar:professional-works
         
   sidebar:
     - id: awards
@@ -33,6 +34,15 @@ website:
       contents:
         - additionalpages/work-experience.qmd
         - additionalpages/volunteer-experience.qmd
+    - id: professional-works
+      title: "Professional Works"
+      style: "docked"
+      background: light
+      collapse-level: 3
+      contents:
+        - additionalpages/presentations.qmd
+        - additionalpages/publications.qmd
+        - additionalpages/reports.qmd
 
 format:
   html:

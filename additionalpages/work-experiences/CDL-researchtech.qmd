@@ -1,13 +1,14 @@
 ---
 title: "Lab Manager & Research Technician"
-subtitle: September 2023 - August 2026
+subtitle: "Conservation Decisions Lab"
 description: " "
+date: 31 August 2026
 format: html
 ---
 
-## Conservation Decisions Lab
+## University of British Columbia, Vancouver
 
-### University of British Columbia, Vancouver
+### September 2023 - August 2026
 
 #### Full-Time
 
