@@ -14,8 +14,7 @@ website:
       - href: additionalpages/education.qmd
         text: Education
       - sidebar:awards
-      - href: additionalpages/work-experience.qmd
-        text: Work Experience 
+      - sidebar:experience
         
   sidebar:
     - id: awards
@@ -26,6 +25,14 @@ website:
       contents: 
         - additionalpages/undergraduate-awards.qmd
         - additionalpages/graduate-awards.qmd
+    - id: experience
+      title: "Experience"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - additionalpages/work-experience.qmd
+        - additionalpages/volunteer-experience.qmd
 
 format:
   html:

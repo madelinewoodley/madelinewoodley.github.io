@@ -1,0 +1,48 @@
+---
+title: "Lab Manager & Research Technician"
+subtitle: September 2023 - August 2026
+description: " "
+format: html
+---
+
+## Conservation Decisions Lab
+
+### University of British Columbia, Vancouver
+
+#### Full-Time
+
+- Lead cumulative effects research in the southern gulf islands; responsibilities included:
+
+  - Managing field schedule and coordinating with team members;
+
+  - Planning sampling methods and executing data collection for short- and long-term research projects – includes use of camera traps to estimate deer density, vegetation sampling to assess impact of stressors such as overbrowsing, climate stress, and invasive species;
+
+  - Ordering, organizing, and maintaining equipment (e.g., camera traps, research vehicle and vessel, small tools and machinery, hypsometer and other vegetation measuring equipment);
+
+  - Managing data in software programs such as RStudio, ArcGIS Pro, Microsoft Excel, and NVivo and conducting analyses using descriptive statistics, generalized linear models, and linear regressions;
+
+  - Lead- and co-authoring written reports and journal publications on findings.
+
+- Held relationships and working with local environmental organizations and Indigenous communities in the southern gulf islands; responsibilities included:
+
+  - Managing multiple contracts at a time on behalf of the lab;
+
+  - Writing land management plans for local conservancies;
+
+  - Establishing sampling plans to assist partner organizations in conducting ecological monitoring;
+
+  - Conducting ecological baseline assessments and species at risk monitoring (e.g., Common Nighthawk, Western Screech-Owl, yellow montane violet).
+
+- Supported graduate students (PhD and Master’s level) with their research, including data collection and analysis, as well as writing and editing papers for publication – this involved working with both quantitative (e.g., vegetation cover estimates, movement and abundance data for Columbia spotted frog and Columbian black-tailed deer populations) and qualitative data (e.g., archival materials, interviews).
+
+- Supported a team (ranging in size from 10-20 people) of staff, students (undergraduate and graduate) and the Principal Investigator (PI), in the capacity of lab manager, to foster a healthy, productive, and well-functioning work environment; responsibilities included:
+
+  - Organizing and managing lab-related scheduling, including lab meetings, student-supervisor meetings, group social and work events, as well as handling meeting requests on behalf of the PI;
+
+  - Working closely with the departmental financial office and the PI to proactively and equitably manage lab finances drawn from multiple funding sources (grants, contracts, contributions from private donors) – tasks include reconciling lab credit card charges, assisting staff and students with personal reimbursements, supporting grant applications, as well as keeping track of student appointments and salaries, while keeping an up-to-date grant budgeting spreadsheet to determine where to pay expenses from and ensure individual grants are not overextended;
+
+  - Working closely with the departmental administrative office to support students with administrative questions and concerns, including onboarding and offboarding;
+
+  - Ordering, managing, improving, and maintaining lab office supplies and spaces to be safe and highly functional workspaces for staff and students;
+
+  - Regularly checking in with lab members to identify potential areas of concern and room for improvement to promote a safe and supportive work environment.
